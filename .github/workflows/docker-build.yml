@@ -38,7 +38,7 @@ jobs:
           shared-key: docker-${{ inputs.cargo_profile }}
           save-if: ${{ github.ref == 'refs/heads/develop' }}
 
-      - uses: cargo-bins/cargo-binstall@851112458b5f28a29e5bc14a690c3f283d9dcc6f # v1.26.2
+      - uses: cargo-bins/cargo-binstall@7798e8ee46eeeed4ee36147331e6e758adb40222 # v1.31.0
       - name: Install cargo-leptos
         run: cargo binstall -y --locked cargo-leptos@0.3.5
 
